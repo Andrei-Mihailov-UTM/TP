@@ -1,0 +1,11 @@
+python -m arsenal.privesc.diferenta arsenal/privesc/start
+
+baza: 9  acum: 13
+4 SUID noi fata de sistemul curat
+  /bin/cp
+  /usr/bin/find
+  /usr/bin/nmap
+  /usr/bin/vim.basic
+periculoase NOI: ['/bin/cp', '/usr/bin/find', '/usr/bin/nmap', '/usr/bin/vim.basic']
+
+Cod de iesire: 0

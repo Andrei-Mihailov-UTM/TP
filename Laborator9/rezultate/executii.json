@@ -1,0 +1,60 @@
+{
+  "data": "2026-12-01",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executii": [
+    {
+      "comanda": "python demonstratie.py",
+      "cod_iesire": 0,
+      "stdout": "linii SUID: 14\nSUID distincte: 13\n13 SUID, 4 cu risc mare\n['cp', 'find', 'nmap', 'vim.basic']\nGrupare dupa risc:\n{\n  \"mare\": [\n    \"cp\",\n    \"find\",\n    \"nmap\",\n    \"vim.basic\",\n    \"ana\",\n    \"www-data\"\n  ],\n  \"normal\": [\n    \"mount\",\n    \"su\",\n    \"umount\",\n    \"chfn\",\n    \"chsh\",\n    \"gpasswd\",\n    \"newgrp\",\n    \"passwd\",\n    \"sudo\",\n    \"ana\",\n    \"root\",\n    \"root\",\n    \"www-data\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.enum arsenal/privesc/start",
+      "cod_iesire": 0,
+      "stdout": "suid: 13 gasite, 4 cu risc mare\nsudo: 3 gasite, 2 cu risc mare\ncron: 3 gasite, 0 cu risc mare\nutilizatori implicati: ana, root, www-data\nRaport salvat in enum.json\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.enum arsenal/privesc/start --json",
+      "cod_iesire": 0,
+      "stdout": "{\n  \"suid\": [\n    {\n      \"cale\": \"/bin/cp\",\n      \"nume\": \"cp\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/bin/mount\",\n      \"nume\": \"mount\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/bin/su\",\n      \"nume\": \"su\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/bin/umount\",\n      \"nume\": \"umount\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/chfn\",\n      \"nume\": \"chfn\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/chsh\",\n      \"nume\": \"chsh\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/find\",\n      \"nume\": \"find\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/usr/bin/gpasswd\",\n      \"nume\": \"gpasswd\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/newgrp\",\n      \"nume\": \"newgrp\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/nmap\",\n      \"nume\": \"nmap\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/usr/bin/passwd\",\n      \"nume\": \"passwd\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/sudo\",\n      \"nume\": \"sudo\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"cale\": \"/usr/bin/vim.basic\",\n      \"nume\": \"vim.basic\",\n      \"risc\": \"mare\"\n    }\n  ],\n  \"sudo\": [\n    {\n      \"user\": \"ana\",\n      \"drept\": \"(ALL) NOPASSWD: /usr/bin/vim.basic\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"user\": \"ana\",\n      \"drept\": \"(ALL) /usr/bin/apt\",\n      \"risc\": \"normal\"\n    },\n    {\n      \"user\": \"www-data\",\n      \"drept\": \"(root) NOPASSWD: /usr/bin/find\",\n      \"risc\": \"mare\"\n    }\n  ],\n  \"cron\": [\n    {\n      \"user\": \"root\",\n      \"comanda\": \"cd / && run-parts --report /etc/cron.hourly\"\n    },\n    {\n      \"user\": \"root\",\n      \"comanda\": \"/opt/backup/run.sh\"\n    },\n    {\n      \"user\": \"www-data\",\n      \"comanda\": \"/home/www-data/clean.sh\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.enum arsenal/privesc/start --json --risc mare",
+      "cod_iesire": 0,
+      "stdout": "{\n  \"suid\": [\n    {\n      \"cale\": \"/bin/cp\",\n      \"nume\": \"cp\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/usr/bin/find\",\n      \"nume\": \"find\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/usr/bin/nmap\",\n      \"nume\": \"nmap\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"cale\": \"/usr/bin/vim.basic\",\n      \"nume\": \"vim.basic\",\n      \"risc\": \"mare\"\n    }\n  ],\n  \"sudo\": [\n    {\n      \"user\": \"ana\",\n      \"drept\": \"(ALL) NOPASSWD: /usr/bin/vim.basic\",\n      \"risc\": \"mare\"\n    },\n    {\n      \"user\": \"www-data\",\n      \"drept\": \"(root) NOPASSWD: /usr/bin/find\",\n      \"risc\": \"mare\"\n    }\n  ],\n  \"cron\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.diferenta arsenal/privesc/start --json",
+      "cod_iesire": 0,
+      "stdout": "{\n  \"baza\": 9,\n  \"acum\": 13,\n  \"noi\": [\n    \"/bin/cp\",\n    \"/usr/bin/find\",\n    \"/usr/bin/nmap\",\n    \"/usr/bin/vim.basic\"\n  ],\n  \"risc\": {\n    \"cp\": \"mare\",\n    \"find\": \"mare\",\n    \"nmap\": \"mare\",\n    \"vim.basic\": \"mare\"\n  },\n  \"periculoase\": [\n    \"/bin/cp\",\n    \"/usr/bin/find\",\n    \"/usr/bin/nmap\",\n    \"/usr/bin/vim.basic\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.diferenta arsenal/privesc/start",
+      "cod_iesire": 0,
+      "stdout": "baza: 9  acum: 13\n4 SUID noi fata de sistemul curat\n  /bin/cp\n  /usr/bin/find\n  /usr/bin/nmap\n  /usr/bin/vim.basic\npericuloase NOI: ['/bin/cp', '/usr/bin/find', '/usr/bin/nmap', '/usr/bin/vim.basic']\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m pytest -q arsenal/privesc/test_diferenta.py",
+      "cod_iesire": 0,
+      "stdout": ".                                                                        [100%]\n1 passed in 0.09s\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m pytest -q arsenal/privesc",
+      "cod_iesire": 0,
+      "stdout": ".........                                                                [100%]\n9 passed in 0.65s\n",
+      "stderr": ""
+    },
+    {
+      "comanda": "python -m arsenal.privesc.enum capturi_inexistente",
+      "cod_iesire": 2,
+      "stdout": "",
+      "stderr": "Eroare: [Errno 2] No such file or directory: 'capturi_inexistente\\\\suid.txt'\n"
+    }
+  ]
+}

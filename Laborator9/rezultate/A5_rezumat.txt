@@ -1,0 +1,9 @@
+python -m arsenal.privesc.enum arsenal/privesc/start
+
+suid: 13 gasite, 4 cu risc mare
+sudo: 3 gasite, 2 cu risc mare
+cron: 3 gasite, 0 cu risc mare
+utilizatori implicati: ana, root, www-data
+Raport salvat in enum.json
+
+Cod de iesire: 0

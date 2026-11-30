@@ -1,0 +1,5 @@
+python -m arsenal.privesc.enum capturi_inexistente
+
+Eroare: [Errno 2] No such file or directory: 'capturi_inexistente\\suid.txt'
+
+Cod de iesire: 2

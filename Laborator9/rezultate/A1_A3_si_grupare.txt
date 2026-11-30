@@ -1,0 +1,34 @@
+python demonstratie.py
+
+linii SUID: 14
+SUID distincte: 13
+13 SUID, 4 cu risc mare
+['cp', 'find', 'nmap', 'vim.basic']
+Grupare dupa risc:
+{
+  "mare": [
+    "cp",
+    "find",
+    "nmap",
+    "vim.basic",
+    "ana",
+    "www-data"
+  ],
+  "normal": [
+    "mount",
+    "su",
+    "umount",
+    "chfn",
+    "chsh",
+    "gpasswd",
+    "newgrp",
+    "passwd",
+    "sudo",
+    "ana",
+    "root",
+    "root",
+    "www-data"
+  ]
+}
+
+Cod de iesire: 0

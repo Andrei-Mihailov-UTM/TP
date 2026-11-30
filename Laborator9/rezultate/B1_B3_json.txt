@@ -1,0 +1,26 @@
+python -m arsenal.privesc.diferenta arsenal/privesc/start --json
+
+{
+  "baza": 9,
+  "acum": 13,
+  "noi": [
+    "/bin/cp",
+    "/usr/bin/find",
+    "/usr/bin/nmap",
+    "/usr/bin/vim.basic"
+  ],
+  "risc": {
+    "cp": "mare",
+    "find": "mare",
+    "nmap": "mare",
+    "vim.basic": "mare"
+  },
+  "periculoase": [
+    "/bin/cp",
+    "/usr/bin/find",
+    "/usr/bin/nmap",
+    "/usr/bin/vim.basic"
+  ]
+}
+
+Cod de iesire: 0
