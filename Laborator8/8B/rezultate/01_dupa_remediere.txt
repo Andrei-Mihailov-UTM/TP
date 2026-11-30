@@ -1,0 +1,7 @@
+Comanda: python inventar.py tinte.json --prag 1000
+Tinte citite: 6
+ssh: [22]
+Peste 1000: []
+Raport salvat in raport_inventar.json
+
+Cod de iesire: 0

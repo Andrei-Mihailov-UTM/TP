@@ -1,0 +1,15 @@
+Comanda: python inventar.py tinte.json --prag 1000
+Tinte citite: 6
+ssh: [22]
+Traceback (most recent call last):
+  File "C:\Users\Andrei\exercitiu-git\depanare\inventar.py", line 68, in <module>
+    main()
+  File "C:\Users\Andrei\exercitiu-git\depanare\inventar.py", line 59, in main
+    mari = peste_prag(tinte, a.prag)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\exercitiu-git\depanare\inventar.py", line 41, in peste_prag
+    if port > prag:
+       ^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+
+Cod de iesire: 1
