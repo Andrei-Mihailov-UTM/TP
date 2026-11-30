@@ -1,0 +1,9 @@
+Comanda: python bonus_bs4.py 
+Moment: 2026-11-30T22:15:50.353411+02:00
+
+Fragment cunoscut: simplu= '' bs4= 'Salut & Python'
+Titlu simplu: CYBERCOR
+Titlu bs4: CYBERCOR
+Legături regex: 1 bs4: 1
+
+Cod de ieșire: 0

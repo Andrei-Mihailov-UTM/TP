@@ -1,0 +1,28 @@
+Comanda: python test_webtools.py
+Moment: 2026-11-30T22:17:31.330018+02:00
+
+test_bonus_parser (__main__.WebToolsTests.test_bonus_parser)
+BeautifulSoup acoperă majuscule, atribute și entități HTML. ... ok
+test_header_score (__main__.WebToolsTests.test_header_score)
+Scorul folosește valorile booleene și numărul real de antete. ... ok
+test_image_parser (__main__.WebToolsTests.test_image_parser)
+Verifică exact cele trei imagini din fragmentul profesorului. ... ok
+test_links_unique_and_schemes (__main__.WebToolsTests.test_links_unique_and_schemes)
+Linkurile repetate și schemele non-web nu umflă numărătoarea. ... ok
+test_missing_robots_and_http_error (__main__.WebToolsTests.test_missing_robots_and_http_error)
+404 și 500 sunt diferențiate; raise_for_status este verificat local. ... ok
+test_network_failure (__main__.WebToolsTests.test_network_failure)
+O eroare de transport produce False sau None, nu un HTTP inventat. ... ok
+test_robots_comments_none_empty (__main__.WebToolsTests.test_robots_comments_none_empty)
+None, comentariile și directivele vide sunt tratate explicit. ... ok
+test_timeout_and_custom_header_scope (__main__.WebToolsTests.test_timeout_and_custom_header_scope)
+Timeoutul ajunge în requests; User-Agent personalizat doar la httpbin. ... ok
+test_title_and_missing_tags (__main__.WebToolsTests.test_title_and_missing_tags)
+Titlul este curățat, iar tagurile lipsă nu produc felieri greșite. ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.023s
+
+OK
+
+Cod de ieșire: 0

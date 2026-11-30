@@ -1,0 +1,47 @@
+Comanda: python part2_methods.py 
+Moment: 2026-11-30T22:14:51.179380+02:00
+
+Ex. 9 | status: 200
+ok: True
+url: https://cybercor.org/
+encoding: utf-8
+Ex. 10
+Serverul a răspuns fără eroare HTTP: 200
+Ex. 11 | antete
+Date: Mon, 30 Nov 2026 20:14:53 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=XyrWzejjY%2FX1h2eq7zk7NScFEjkw6ULDjUhDYrIQcVryYLFcYnctzobgMLEtXFv0vlyz4F5bAbSjIF%2FjD15jWVEj8HEK242WRX%2FINQb8mFfhxU4r0HoIg4husv4mwivThVPVmAyFRkFmefU%3D"}]}
+Cache-Control: no-cache
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Last-Modified: Wed, 14 Oct 2026 19:03:10 GMT
+X-Powered-By: Express
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-XSS-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+cf-cache-status: DYNAMIC
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a62c8561dd5d0230-WAW
+alt-svc: h3=":443"; ma=86400
+Ex. 12 | Server: cloudflare
+Content-Type: text/html; charset=utf-8
+content-type: text/html; charset=utf-8
+Ex. 13 | cyber: 9
+Ex. 14 | titlu: CYBERCOR
+Ex. 15 | linii: 32 lungimea maximă: 218
+Ex. 16 | Conexiune securizată
+Ex. 17 | redirecționări: 1
+301 http://cybercor.org/ -> https://cybercor.org/
+Final: 200 https://cybercor.org/
+Ex. 18 | HEAD: 0 GET: 1540 octeți
+Ex. 19
+Niciun cookie setat
+Ex. 20
+User-Agent trimis: WebLab-Andrei-Mihailov
+User-Agent primit: WebLab-Andrei-Mihailov
+Confirmat: True
+
+Cod de ieșire: 0

@@ -1,0 +1,29 @@
+Comanda: python part3_functions.py 
+Moment: 2026-11-30T22:15:01.756285+02:00
+
+Ex. 21 | fetch: 200
+Ex. 22 | / 200
+Ex. 22 | /robots.txt 200
+Ex. 22 | /sitemap.xml 200
+Ex. 23 | implicit: 200
+timeout=3: 200
+Ex. 24 | CYBERCOR
+Ex. 25
+Help on function get_title in module webtools:
+
+get_title(html: str) -> str
+    Extrage titlul prin find și slicing; întoarce șir gol dacă lipsește.
+
+Ex. 26 | MissingSchema Invalid URL '123': No scheme supplied. Perhaps you meant https://123?
+Ex. 27 | domeniu inexistent: False
+Ex. 28 | {'/': 200, '/robots.txt': 200, '/sitemap.xml': 200}
+Ex. 29 | Server: cloudflare
+Ex. 30 | {'Strict-Transport-Security': False, 'Content-Security-Policy': False, 'X-Frame-Options': True, 'X-Content-Type-Options': True, 'Referrer-Policy': True}
+Ex. 31 | 3/5
+Ex. 32 | ['/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/']
+Ex. 32 | None: []
+Ex. 33 | {'https://cybercor.org': 0.28262549987994134, 'https://cybercor.org/robots.txt': 0.4678147002123296}
+Ex. 34
+verificat | url=https://cybercor.org | status=200
+
+Cod de ieșire: 0

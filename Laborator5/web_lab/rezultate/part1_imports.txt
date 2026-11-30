@@ -1,0 +1,29 @@
+Comanda: python part1_imports.py
+Moment: 2026-11-30T22:17:22.059603+02:00
+
+Ex. 1 | requests: 2.34.2
+Ex. 2 requests.get | status: 200
+Ex. 2 get | status: 200
+Ex. 3 rq.get | status: 200
+Ex. 4 | status: 403 | răspuns HTTP respins de server
+error code: 1010
+
+Ex. 5 | dir(requests): ['ConnectTimeout', 'ConnectionError', 'DependencyWarning', 'FileModeWarning', 'HTTPError', 'JSONDecodeError', 'NullHandler', 'PreparedRequest', 'ReadTimeout', 'Request', 'RequestException', 'RequestsDependencyWarning', 'Response', 'Session', 'Timeout', 'TooManyRedirects', 'URLRequired', '__all__', '__author__', '__author_email__', '__build__', '__builtins__', '__cached__', '__cake__', '__copyright__', '__description__', '__doc__', '__file__', '__license__', '__loader__', '__name__', '__package__', '__path__', '__spec__', '__title__', '__url__', '__version__', '_check_cryptography', '_internal_utils', '_types', 'adapters', 'annotations', 'api', 'auth', 'certs', 'chardet_version', 'charset_normalizer_version', 'check_compatibility', 'codes', 'compat', 'cookies', 'delete', 'exceptions', 'get', 'head', 'hooks', 'logging', 'models', 'options', 'packages', 'patch', 'post', 'put', 'request', 'session', 'sessions', 'ssl', 'status_codes', 'structures', 'urllib3', 'utils', 'warnings']
+Ex. 6 | help(requests.get)
+Help on function get in module requests.api:
+
+get(url: '_t.UriType', params: '_t.ParamsType' = None, **kwargs: 'Unpack[_t.GetKwargs]') -> 'Response'
+    Sends a GET request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param params: (optional) Dictionary, list of tuples or bytes to send
+        in the query string for the :class:`Request`.
+    :param \*\*kwargs: Optional arguments that ``request`` takes.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+
+timeout: 200
+Ex. 7 | perf_counter=0.324984s; response.elapsed=0.322469s
+Ex. 8 | bs4 disponibil: 4.15.0
+
+Cod de ieșire: 0

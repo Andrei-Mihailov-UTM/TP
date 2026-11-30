@@ -1,0 +1,39 @@
+Переносить строки
+	<!doctype html>
+	<html lang="en">
+	  <head>
+	    <meta charset="UTF-8" />
+	    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	    <!-- TODO: Set the document title to the name of your application -->
+	    <title>CYBERCOR</title>
+	    <meta name="description" content="CYBERCOR Moldova Cybersecurity">
+	    <meta name="author" content="Lovable" />
+	
+
+	    <!-- TODO: Update og:title to match your application name -->
+	    
+	    
+	    <meta property="og:type" content="website" />
+	    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a30f2f7c-decc-4023-b27f-dd82e9abbe5a/id-preview-2afac567--6b8c54e1-c4bd-47eb-81b0-7a99728c0bd6.lovable.app-1771684514115.png">
+	
+
+	    <meta name="twitter:card" content="summary_large_image" />
+	    <meta name="twitter:site" content="@Lovable" />
+	    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a30f2f7c-decc-4023-b27f-dd82e9abbe5a/id-preview-2afac567--6b8c54e1-c4bd-47eb-81b0-7a99728c0bd6.lovable.app-1771684514115.png">
+	    <meta property="og:title" content="CYBERCOR">
+	  <meta name="twitter:title" content="CYBERCOR">
+	  <meta property="og:description" content="CYBERCOR Moldova Cybersecurity">
+	  <meta name="twitter:description" content="CYBERCOR Moldova Cybersecurity">
+	  <script type="module" crossorigin src="/assets/index-BY_vF6rs.js"></script>
+	  <link rel="stylesheet" crossorigin href="/assets/index-CErP0EKt.css">
+	</head>
+	
+
+	  <body>
+	    <div id="root"></div>
+	
+
+	  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"95894adca116457881983dea2c208788","r":1,"spa":2}' crossorigin="anonymous"></script>
+	</body>
+	</html>
+	

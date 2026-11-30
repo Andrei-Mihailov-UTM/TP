@@ -1,0 +1,71 @@
+{
+  "url": "https://cybercor.org",
+  "checked_at": "2026-11-30T22:15:43.696102+02:00",
+  "status": 200,
+  "final_url": "https://cybercor.org/",
+  "title": "CYBERCOR",
+  "ip": "172.67.211.96",
+  "redirects": [
+    {
+      "status": 301,
+      "url": "http://cybercor.org/",
+      "location": "https://cybercor.org/"
+    }
+  ],
+  "http_final_url": "https://cybercor.org/",
+  "http_final_status": 200,
+  "security_headers": {
+    "Strict-Transport-Security": false,
+    "Content-Security-Policy": false,
+    "X-Frame-Options": true,
+    "X-Content-Type-Options": true,
+    "Referrer-Policy": true
+  },
+  "security_score": "3/5",
+  "certificate_days_left": 61,
+  "links": {
+    "internal": [
+      "https://cybercor.org/assets/index-CErP0EKt.css"
+    ],
+    "external": []
+  },
+  "link_counts": {
+    "internal": 1,
+    "external": 0
+  },
+  "disallowed_paths": [
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/",
+    "/"
+  ],
+  "robots_available": true,
+  "errors": {}
+}

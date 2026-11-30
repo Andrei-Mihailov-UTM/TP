@@ -1,0 +1,28 @@
+Comanda: python main.py https://cybercor.org
+Moment: 2026-11-30T22:15:33.589685+02:00
+
+Ex. 44 | CYBERCOR
+Ex. 45 | import direct: CYBERCOR
+Antete: {'Strict-Transport-Security': False, 'Content-Security-Policy': False, 'X-Frame-Options': True, 'X-Content-Type-Options': True, 'Referrer-Policy': True}
+Ex. 46 | import webtools: autotestul nu rulează
+Ex. 47 | DEFAULT_HEADERS: {'User-Agent': 'WebLab-Andrei-Mihailov'}
+Ex. 48 | URL primit: https://cybercor.org
+Ex. 49 | report.csv: {'/': 200, '/robots.txt': 200, '/sitemap.xml': 200}
+Ex. 50
+=== Raport site: https://cybercor.org ===
+checked_at: 2026-11-30T22:15:43.696102+02:00
+status: 200
+final_url: https://cybercor.org/
+title: CYBERCOR
+ip: 172.67.211.96
+redirects: [{'status': 301, 'url': 'http://cybercor.org/', 'location': 'https://cybercor.org/'}]
+http_final_url: https://cybercor.org/
+http_final_status: 200
+security_score: 3/5
+certificate_days_left: 61
+link_counts: {'internal': 1, 'external': 0}
+disallowed_paths: ['/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/', '/']
+errors: {}
+Salvat în report.json
+
+Cod de ieșire: 0
