@@ -1,0 +1,39 @@
+[
+  {
+    "status": 200,
+    "final_url": "https://httpbin.org/get",
+    "redirects": 0,
+    "seconds": 0.54725,
+    "content_type": "application/json",
+    "path": "/get"
+  },
+  {
+    "status": 200,
+    "final_url": "https://httpbin.org/get",
+    "redirects": 2,
+    "seconds": 0.132084,
+    "content_type": "application/json",
+    "path": "/redirect/2"
+  },
+  {
+    "status": 200,
+    "final_url": "https://httpbin.org/delay/1",
+    "redirects": 0,
+    "seconds": 1.503687,
+    "content_type": "application/json",
+    "path": "/delay/1"
+  },
+  {
+    "status": 404,
+    "final_url": "https://httpbin.org/status/404",
+    "redirects": 0,
+    "seconds": 0.445523,
+    "content_type": "text/html; charset=utf-8",
+    "path": "/status/404"
+  },
+  {
+    "status": null,
+    "error": "timeout: 3 secunde",
+    "path": "/delay/5"
+  }
+]

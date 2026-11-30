@@ -1,0 +1,22 @@
+Comanda: python -m unittest -v test_httptools
+Moment: 2026-11-30T23:04:51.411054+02:00
+
+test_aceeasi_sesiune (test_httptools.TestHTTP.test_aceeasi_sesiune) ... ok
+test_agent (test_httptools.TestHTTP.test_agent) ... ok
+test_fara_conexiune (test_httptools.TestHTTP.test_fara_conexiune) ... ok
+test_fara_sesiune (test_httptools.TestHTTP.test_fara_sesiune) ... ok
+test_json_invalid (test_httptools.TestHTTP.test_json_invalid) ... ok
+test_login (test_httptools.TestHTTP.test_login) ... ok
+test_main_filtrare_sortare_numarare (test_httptools.TestHTTP.test_main_filtrare_sortare_numarare) ... ok
+test_parametri_speciali (test_httptools.TestHTTP.test_parametri_speciali) ... ok
+test_post_json_si_formular (test_httptools.TestHTTP.test_post_json_si_formular) ... ok
+test_raport_si_timeout (test_httptools.TestHTTP.test_raport_si_timeout) ... ok
+test_redirectari (test_httptools.TestHTTP.test_redirectari) ... ok
+test_stari_reale_nu_argumentul (test_httptools.TestHTTP.test_stari_reale_nu_argumentul) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.015s
+
+OK
+
+Cod iesire: 0

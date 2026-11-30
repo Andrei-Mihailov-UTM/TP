@@ -1,0 +1,23 @@
+Comanda: python demonstratie.py
+Moment: 2026-11-30T23:03:50.461157+02:00
+search([{'q': 'python', 'page': '2'}]) -> {'page': '2', 'q': 'python'}
+search([{'q': 'hello world & co'}]) -> {'q': 'hello world & co'}
+search_url([{'q': 'hello world & co'}]) -> 'https://httpbin.org/get?q=hello+world+%26+co'
+fetch_with_agent(['MyBot/1.0']) -> 'MyBot/1.0'
+default_agent([]) -> 'python-requests/2.34.2'
+post_json([{'name': 'Ana', 'age': 19, 'tags': ['a', 'b']}]) -> {'age': 19, 'name': 'Ana', 'tags': ['a', 'b']}
+post_form([{'user': 'ana', 'city': 'Bălți'}]) -> {'city': 'Bălți', 'user': 'ana'}
+describe_status([200]) -> 'succes'
+describe_status([404]) -> 'eroare client'
+describe_status([503]) -> 'eroare server'
+is_ok([204]) -> True
+is_ok([500]) -> False
+count_redirects([3]) -> 3
+final_url([2]) -> 'https://httpbin.org/get'
+first_hop([3]) -> '/relative-redirect/2'
+cookie_demo(['theme', 'dark']) -> {'theme': 'dark'}
+no_session_demo(['theme', 'dark']) -> {}
+check_login(['admin', 'secret']) -> True
+check_login(['admin', 'gresit']) -> False
+
+Cod iesire: 0

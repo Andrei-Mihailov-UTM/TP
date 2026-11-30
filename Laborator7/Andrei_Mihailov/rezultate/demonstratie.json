@@ -1,0 +1,171 @@
+[
+  {
+    "functie": "search",
+    "argumente": [
+      {
+        "q": "python",
+        "page": "2"
+      }
+    ],
+    "rezultat": {
+      "page": "2",
+      "q": "python"
+    }
+  },
+  {
+    "functie": "search",
+    "argumente": [
+      {
+        "q": "hello world & co"
+      }
+    ],
+    "rezultat": {
+      "q": "hello world & co"
+    }
+  },
+  {
+    "functie": "search_url",
+    "argumente": [
+      {
+        "q": "hello world & co"
+      }
+    ],
+    "rezultat": "https://httpbin.org/get?q=hello+world+%26+co"
+  },
+  {
+    "functie": "fetch_with_agent",
+    "argumente": [
+      "MyBot/1.0"
+    ],
+    "rezultat": "MyBot/1.0"
+  },
+  {
+    "functie": "default_agent",
+    "argumente": [],
+    "rezultat": "python-requests/2.34.2"
+  },
+  {
+    "functie": "post_json",
+    "argumente": [
+      {
+        "name": "Ana",
+        "age": 19,
+        "tags": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "rezultat": {
+      "age": 19,
+      "name": "Ana",
+      "tags": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  {
+    "functie": "post_form",
+    "argumente": [
+      {
+        "user": "ana",
+        "city": "Bălți"
+      }
+    ],
+    "rezultat": {
+      "city": "Bălți",
+      "user": "ana"
+    }
+  },
+  {
+    "functie": "describe_status",
+    "argumente": [
+      200
+    ],
+    "rezultat": "succes"
+  },
+  {
+    "functie": "describe_status",
+    "argumente": [
+      404
+    ],
+    "rezultat": "eroare client"
+  },
+  {
+    "functie": "describe_status",
+    "argumente": [
+      503
+    ],
+    "rezultat": "eroare server"
+  },
+  {
+    "functie": "is_ok",
+    "argumente": [
+      204
+    ],
+    "rezultat": true
+  },
+  {
+    "functie": "is_ok",
+    "argumente": [
+      500
+    ],
+    "rezultat": false
+  },
+  {
+    "functie": "count_redirects",
+    "argumente": [
+      3
+    ],
+    "rezultat": 3
+  },
+  {
+    "functie": "final_url",
+    "argumente": [
+      2
+    ],
+    "rezultat": "https://httpbin.org/get"
+  },
+  {
+    "functie": "first_hop",
+    "argumente": [
+      3
+    ],
+    "rezultat": "/relative-redirect/2"
+  },
+  {
+    "functie": "cookie_demo",
+    "argumente": [
+      "theme",
+      "dark"
+    ],
+    "rezultat": {
+      "theme": "dark"
+    }
+  },
+  {
+    "functie": "no_session_demo",
+    "argumente": [
+      "theme",
+      "dark"
+    ],
+    "rezultat": {}
+  },
+  {
+    "functie": "check_login",
+    "argumente": [
+      "admin",
+      "secret"
+    ],
+    "rezultat": true
+  },
+  {
+    "functie": "check_login",
+    "argumente": [
+      "admin",
+      "gresit"
+    ],
+    "rezultat": false
+  }
+]
