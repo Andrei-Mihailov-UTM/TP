@@ -1,0 +1,32 @@
+{
+  "tipuri": {
+    "foto.jpg": "jpeg",
+    "ascuns.png": "png",
+    "gasit.zip": "zip/docx"
+  },
+  "siruri": [
+    "IHDR",
+    "IDATx",
+    "IEND",
+    "secret.txtFLAG{ascuns_prin_carving}",
+    "secret.txtPK"
+  ],
+  "metadate": {
+    "exif": {
+      "Model": "iPhone 13",
+      "DateTime": "2026:09:14 10:30:00",
+      "Make": "Apple"
+    },
+    "gps": {
+      "latitudine": 47.016666666666666,
+      "longitudine": 28.8575
+    }
+  },
+  "carving": {
+    "pozitie_zip": 782,
+    "fisiere": [
+      "secret.txt"
+    ],
+    "secret": "FLAG{ascuns_prin_carving}"
+  }
+}

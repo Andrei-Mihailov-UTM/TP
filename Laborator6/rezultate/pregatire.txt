@@ -1,0 +1,14 @@
+Comanda: python probe/pregateste.py
+Moment: 2026-11-30T22:51:49.747783+02:00
+
+  scris: mesaj.txt
+  scris: xor.bin
+  scris: hashuri.txt
+  scris: wordlist.txt
+  scris: foto.jpg
+  adaugat ZIP la coada: ascuns.png
+  scris: challenge.bin
+  scris: challenge_hint.txt
+Gata. Tintele de laborator sunt in: C:\Users\Andrei\Documents\Codex\2026-11-30\instruc-iuni-principale-realizarea-lucr-rilor\outputs\Lucrarea_6\probe
+
+Cod de iesire: 0

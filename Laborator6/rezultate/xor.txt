@@ -1,0 +1,152 @@
+Comanda: python arsenal/forensics/decode.py probe/xor.bin --fisier --xor --iesire rezultate/xor.json
+Moment: 2026-11-30T22:51:50.787719+02:00
+
+{
+  "strat": [],
+  "pasi": [],
+  "rezultat": [
+    {
+      "cheie": 128,
+      "rezultat": "Un singur octet tine tot secretul... gaseste-l! FLAG{xor_un_octet}"
+    },
+    {
+      "cheie": 129,
+      "rezultat": "To!rhofts!nbudu!uhod!unu!rdbsdutm///!f`rdrud,m !GM@Fzyns^to^nbudu|"
+    },
+    {
+      "cheie": 131,
+      "rezultat": "Vm#pjmdvq#l`wfw#wjmf#wlw#pf`qfwvo---#dbpfpwf.o\"#EOBDx{lq\\vm\\l`wfw~"
+    },
+    {
+      "cheie": 133,
+      "rezultat": "Pk%vlkbpw%jfq`q%qlk`%qjq%v`fw`qpi+++%bdv`vq`(i$%CIDB~}jwZpkZjfq`qx"
+    },
+    {
+      "cheie": 134,
+      "rezultat": "Sh&uohast&iercr&rohc&rir&ucetcrsj(((&agucurc+j'&@JGA}~itYshYiercr{"
+    },
+    {
+      "cheie": 136,
+      "rezultat": "]f({afo}z(gk|m|(|afm(|g|({mkzm|}d&&&(oi{m{|m%d)(NDIOspgzW}fWgk|m|u"
+    },
+    {
+      "cheie": 137,
+      "rezultat": "\\g)z`gn|{)fj}l})}`gl)}f})zlj{l}|e''')nhzlz}l$e()OEHNrqf{V|gVfj}l}t"
+    },
+    {
+      "cheie": 142,
+      "rezultat": "[`.}g`i{|.amzkz.zg`k.zaz.}km|kz{b   .io}k}zk#b/.HBOIuva|Q{`Qamzkzs"
+    },
+    {
+      "cheie": 143,
+      "rezultat": "Za/|fahz}/`l{j{/{faj/{`{/|jl}j{zc!!!/hn|j|{j\"c./ICNHtw`}PzaP`l{j{r"
+    },
+    {
+      "cheie": 146,
+      "rezultat": "G|2a{|ug`2}qfwf2f{|w2f}f2awq`wfg~<<<2usawafw?~32T^SUij}`Mg|M}qfwfo"
+    },
+    {
+      "cheie": 148,
+      "rezultat": "Az4g}zsaf4{w`q`4`}zq4`{`4gqwfq`ax:::4sugqg`q9x54RXUSol{fKazK{w`q`i"
+    },
+    {
+      "cheie": 149,
+      "rezultat": "@{5f|{r`g5zvapa5a|{p5aza5fpvgpa`y;;;5rtfpfap8y45SYTRnmzgJ`{Jzvapah"
+    },
+    {
+      "cheie": 151,
+      "rezultat": "By7d~ypbe7xtcrc7c~yr7cxc7drtercb{9997pvdrdcr:{67Q[VPloxeHbyHxtcrcj"
+    },
+    {
+      "cheie": 153,
+      "rezultat": "Lw9jpw~lk9vzm|m9mpw|9mvm9j|zk|mlu7779~xj|jm|4u89_UX^bavkFlwFvzm|md"
+    },
+    {
+      "cheie": 155,
+      "rezultat": "Nu;hru|ni;txo~o;oru~;oto;h~xi~onw555;|zh~ho~6w:;]WZ\\`ctiDnuDtxo~of"
+    },
+    {
+      "cheie": 157,
+      "rezultat": "Hs=ntszho=r~ixi=itsx=iri=nx~oxihq333=z|nxnix0q<=[Q\\ZferoBhsBr~ixi`"
+    },
+    {
+      "cheie": 159,
+      "rezultat": "Jq?lvqxjm?p|kzk?kvqz?kpk?lz|mzkjs111?x~lzlkz2s>?YS^Xdgpm@jq@p|kzkb"
+    }
+  ],
+  "rezultat_hex": "d5eea0f3e9eee7f5f2a0efe3f4e5f4a0f4e9eee5a0f4eff4a0f3e5e3f2e5f4f5ecaeaeaea0e7e1f3e5f3f4e5adeca1a0c6ccc1c7fbf8eff2dff5eedfefe3f4e5f4fd",
+  "oprire": "date binare",
+  "candidati_xor": [
+    {
+      "cheie": 128,
+      "rezultat": "Un singur octet tine tot secretul... gaseste-l! FLAG{xor_un_octet}"
+    },
+    {
+      "cheie": 129,
+      "rezultat": "To!rhofts!nbudu!uhod!unu!rdbsdutm///!f`rdrud,m !GM@Fzyns^to^nbudu|"
+    },
+    {
+      "cheie": 131,
+      "rezultat": "Vm#pjmdvq#l`wfw#wjmf#wlw#pf`qfwvo---#dbpfpwf.o\"#EOBDx{lq\\vm\\l`wfw~"
+    },
+    {
+      "cheie": 133,
+      "rezultat": "Pk%vlkbpw%jfq`q%qlk`%qjq%v`fw`qpi+++%bdv`vq`(i$%CIDB~}jwZpkZjfq`qx"
+    },
+    {
+      "cheie": 134,
+      "rezultat": "Sh&uohast&iercr&rohc&rir&ucetcrsj(((&agucurc+j'&@JGA}~itYshYiercr{"
+    },
+    {
+      "cheie": 136,
+      "rezultat": "]f({afo}z(gk|m|(|afm(|g|({mkzm|}d&&&(oi{m{|m%d)(NDIOspgzW}fWgk|m|u"
+    },
+    {
+      "cheie": 137,
+      "rezultat": "\\g)z`gn|{)fj}l})}`gl)}f})zlj{l}|e''')nhzlz}l$e()OEHNrqf{V|gVfj}l}t"
+    },
+    {
+      "cheie": 142,
+      "rezultat": "[`.}g`i{|.amzkz.zg`k.zaz.}km|kz{b   .io}k}zk#b/.HBOIuva|Q{`Qamzkzs"
+    },
+    {
+      "cheie": 143,
+      "rezultat": "Za/|fahz}/`l{j{/{faj/{`{/|jl}j{zc!!!/hn|j|{j\"c./ICNHtw`}PzaP`l{j{r"
+    },
+    {
+      "cheie": 146,
+      "rezultat": "G|2a{|ug`2}qfwf2f{|w2f}f2awq`wfg~<<<2usawafw?~32T^SUij}`Mg|M}qfwfo"
+    },
+    {
+      "cheie": 148,
+      "rezultat": "Az4g}zsaf4{w`q`4`}zq4`{`4gqwfq`ax:::4sugqg`q9x54RXUSol{fKazK{w`q`i"
+    },
+    {
+      "cheie": 149,
+      "rezultat": "@{5f|{r`g5zvapa5a|{p5aza5fpvgpa`y;;;5rtfpfap8y45SYTRnmzgJ`{Jzvapah"
+    },
+    {
+      "cheie": 151,
+      "rezultat": "By7d~ypbe7xtcrc7c~yr7cxc7drtercb{9997pvdrdcr:{67Q[VPloxeHbyHxtcrcj"
+    },
+    {
+      "cheie": 153,
+      "rezultat": "Lw9jpw~lk9vzm|m9mpw|9mvm9j|zk|mlu7779~xj|jm|4u89_UX^bavkFlwFvzm|md"
+    },
+    {
+      "cheie": 155,
+      "rezultat": "Nu;hru|ni;txo~o;oru~;oto;h~xi~onw555;|zh~ho~6w:;]WZ\\`ctiDnuDtxo~of"
+    },
+    {
+      "cheie": 157,
+      "rezultat": "Hs=ntszho=r~ixi=itsx=iri=nx~oxihq333=z|nxnix0q<=[Q\\ZferoBhsBr~ixi`"
+    },
+    {
+      "cheie": 159,
+      "rezultat": "Jq?lvqxjm?p|kzk?kvqz?kpk?lz|mzkjs111?x~lzlkz2s>?YS^Xdgpm@jq@p|kzkb"
+    }
+  ]
+}
+Fisa salvata: rezultate\xor.json
+
+Cod de iesire: 0

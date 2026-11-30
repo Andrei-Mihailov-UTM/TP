@@ -1,0 +1,89 @@
+[
+  {
+    "comanda": [
+      "probe/pregateste.py"
+    ],
+    "moment": "2026-11-30T22:51:49.747783+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/decode.py",
+      "probe/mesaj.txt",
+      "--fisier"
+    ],
+    "moment": "2026-11-30T22:51:50.242795+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/decode.py",
+      "probe/xor.bin",
+      "--fisier",
+      "--xor",
+      "--iesire",
+      "rezultate/xor.json"
+    ],
+    "moment": "2026-11-30T22:51:50.787719+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/decode.py",
+      "probe/hashuri.txt",
+      "--fisier",
+      "--dictionar",
+      "probe/wordlist.txt",
+      "--iesire",
+      "rezultate/hashuri.json"
+    ],
+    "moment": "2026-11-30T22:51:51.081513+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/forensics.py"
+    ],
+    "moment": "2026-11-30T22:51:51.437843+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/stego.py",
+      "ascunde",
+      "probe/foto.jpg",
+      "FLAG{ascuns_in_pixeli}",
+      "stego.png"
+    ],
+    "moment": "2026-11-30T22:51:51.998619+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "arsenal/forensics/stego.py",
+      "dezvaluie",
+      "stego.png"
+    ],
+    "moment": "2026-11-30T22:51:52.428603+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "demonstratie.py"
+    ],
+    "moment": "2026-11-30T22:51:52.838148+02:00",
+    "cod_iesire": 0
+  },
+  {
+    "comanda": [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "teste",
+      "-v"
+    ],
+    "moment": "2026-11-30T22:51:53.551236+02:00",
+    "cod_iesire": 0
+  }
+]

@@ -1,0 +1,25 @@
+Comanda: python -m unittest discover -s teste -v
+Moment: 2026-11-30T22:51:53.551236+02:00
+
+test_base64 (test_decode.TestDecode.test_base64) ... ok
+test_dictionar_trei_algoritmi (test_decode.TestDecode.test_dictionar_trei_algoritmi) ... ok
+test_hash_invalid (test_decode.TestDecode.test_hash_invalid) ... ok
+test_hex_si_url (test_decode.TestDecode.test_hex_si_url) ... ok
+test_limita (test_decode.TestDecode.test_limita) ... ok
+test_ordinea_recunoasterii (test_decode.TestDecode.test_ordinea_recunoasterii) ... ok
+test_straturi_intermediare_citibile (test_decode.TestDecode.test_straturi_intermediare_citibile) ... ok
+test_xor_pastreaza_candidatii (test_decode.TestDecode.test_xor_pastreaza_candidatii) ... ok
+test_fara_exif (test_fisiere.TestFisiere.test_fara_exif) ... ok
+test_fara_zip (test_fisiere.TestFisiere.test_fara_zip) ... ok
+test_gps_sud_vest (test_fisiere.TestFisiere.test_gps_sud_vest) ... ok
+test_lsb_limite (test_fisiere.TestFisiere.test_lsb_limite) ... ok
+test_lsb_utf8_si_diferenta_maxima (test_fisiere.TestFisiere.test_lsb_utf8_si_diferenta_maxima) ... ok
+test_semnatura_ignora_extensia (test_fisiere.TestFisiere.test_semnatura_ignora_extensia) ... ok
+test_terminator_lipsa (test_fisiere.TestFisiere.test_terminator_lipsa) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.192s
+
+OK
+
+Cod de iesire: 0

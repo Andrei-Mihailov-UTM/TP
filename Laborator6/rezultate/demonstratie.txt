@@ -1,0 +1,16 @@
+Comanda: python demonstratie.py
+Moment: 2026-11-30T22:51:52.838148+02:00
+
+A1: b'Salut' primul octet: 83
+Hex: 53616c7574 refacut: b'Salut'
+Straturi: base64 -> base64 -> hex
+Mesaj: FLAG{straturi_de_encoding}
+Candidati XOR imprimabili: 17
+Primul candidat: {'cheie': 128, 'rezultat': 'Un singur octet tine tot secretul... gaseste-l! FLAG{xor_un_octet}'}
+Challenge verificat prin MD5: {'cheie': 128, 'rezultat': 'FLAG{lant_complet_despicat}'}
+MD5: 8c4eb02d9dcef7d0ff91d8e4c7fea91b
+Diferenta maxima pe canal: 1
+Canale modificate: 88
+Mesaj LSB: FLAG{ascuns_in_pixeli}
+
+Cod de iesire: 0

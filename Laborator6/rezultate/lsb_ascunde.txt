@@ -1,0 +1,6 @@
+Comanda: python arsenal/forensics/stego.py ascunde probe/foto.jpg FLAG{ascuns_in_pixeli} stego.png
+Moment: 2026-11-30T22:51:51.998619+02:00
+
+{'octeti_mesaj': 22, 'biti_scrisi': 184, 'canale_schimbate': 88, 'capacitate_octeti': 115199}
+
+Cod de iesire: 0

@@ -1,0 +1,6 @@
+Comanda: python arsenal/forensics/stego.py dezvaluie stego.png
+Moment: 2026-11-30T22:51:52.428603+02:00
+
+FLAG{ascuns_in_pixeli}
+
+Cod de iesire: 0

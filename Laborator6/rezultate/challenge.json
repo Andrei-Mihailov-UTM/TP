@@ -1,0 +1,12 @@
+{
+  "straturi": [
+    "base64"
+  ],
+  "candidati_confirmati": [
+    {
+      "cheie": 128,
+      "rezultat": "FLAG{lant_complet_despicat}"
+    }
+  ],
+  "md5": "8c4eb02d9dcef7d0ff91d8e4c7fea91b"
+}
