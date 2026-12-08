@@ -1,0 +1,13 @@
+python analiza_locala.py local/procese.json
+
+STDOUT:
+{
+  "procese": 319,
+  "suspecte_dupa_cale": 0,
+  "fara_cale_disponibila": 169,
+  "fara_user_disponibil": 169
+}
+
+STDERR:
+
+Cod de iesire: 0

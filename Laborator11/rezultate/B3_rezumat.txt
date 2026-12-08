@@ -1,0 +1,16 @@
+python -m arsenal.windows.inventar arsenal/windows/start
+
+STDOUT:
+Procese: 7 | suspecte: 2
+  [3120] update.exe  (ana)  C:\Users\ana\AppData\Local\Temp\update.exe
+  [3890] svch0st.exe  (ana)  C:\Users\ana\AppData\Roaming\svch0st.exe
+Evenimente: 8 | alarma: 5
+  4625 [warning] administrator: An account failed to log on
+  4625 [warning] administrator: An account failed to log on
+  4625 [warning] administrator: An account failed to log on
+  7045 [warning] SYSTEM: A service was installed: WinUpdateSvc
+  1102 [critical] administrator: The audit log was cleared
+
+STDERR:
+
+Cod de iesire: 0

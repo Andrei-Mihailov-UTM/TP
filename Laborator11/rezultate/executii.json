@@ -1,0 +1,65 @@
+{
+  "python": "3.12.16",
+  "executii": [
+    {
+      "nume": "A1_A2",
+      "comanda": "python -c \"from arsenal.windows.inventar import Proces; p = Proces(3120, 'update.exe', 'ana', r'C:\\Users\\ana\\AppData\\Local\\Temp\\update.exe'); print(p.pid, p.nume); print(p); print(p.e_suspect())\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "A3_A4",
+      "comanda": "python -c \"from arsenal.windows.inventar import procese_din_json, evenimente_din_json; p = procese_din_json('arsenal/windows/start/procese.json'); e = evenimente_din_json('arsenal/windows/start/evenimente.json'); print('procese:', len(p)); print('suspecte:', sum(x.e_suspect() for x in p)); print('evenimente:', len(e)); print('alarma:', sum(x.e_suspect() for x in e))\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B1_B2",
+      "comanda": "python -c \"from arsenal.windows.inventar import Inventar; inv = Inventar.din_json('arsenal/windows/start/procese.json'); print('procese:', len(inv)); print('\\n'.join(f'  [{p.pid}] {p.nume}  {p.cale}' for p in inv.suspecte())); print(inv.pe_user())\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B3_rezumat",
+      "comanda": "python -m arsenal.windows.inventar arsenal/windows/start",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B3_json",
+      "comanda": "python -m arsenal.windows.inventar arsenal/windows/start --json",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B4_pytest",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/windows/test_inventar.py",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "toate_testele",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/windows",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "explicatii_si_scor",
+      "comanda": "python -c \"from arsenal.windows.inventar import Inventar, evenimente_din_json; inv = Inventar.din_json('arsenal/windows/start/procese.json'); ev = evenimente_din_json('arsenal/windows/start/evenimente.json'); print('\\n'.join(f'{e.id}: {e.explica()}' for e in ev if e.e_suspect())); print('scor:', inv.scor(ev))\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "capturi_lipsa",
+      "comanda": "python -m arsenal.windows.inventar inexistent",
+      "cod": 2,
+      "cod_asteptat": 2
+    },
+    {
+      "nume": "inventar_real",
+      "comanda": "python analiza_locala.py local/procese.json",
+      "cod": 0,
+      "cod_asteptat": 0
+    }
+  ]
+}

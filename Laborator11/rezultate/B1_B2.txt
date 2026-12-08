@@ -1,0 +1,11 @@
+python -c "from arsenal.windows.inventar import Inventar; inv = Inventar.din_json('arsenal/windows/start/procese.json'); print('procese:', len(inv)); print('\n'.join(f'  [{p.pid}] {p.nume}  {p.cale}' for p in inv.suspecte())); print(inv.pe_user())"
+
+STDOUT:
+procese: 7
+  [3120] update.exe  C:\Users\ana\AppData\Local\Temp\update.exe
+  [3890] svch0st.exe  C:\Users\ana\AppData\Roaming\svch0st.exe
+{'SYSTEM': ['System', 'svchost.exe'], 'ana': ['explorer.exe', 'chrome.exe', 'update.exe', 'powershell.exe', 'svch0st.exe']}
+
+STDERR:
+
+Cod de iesire: 0

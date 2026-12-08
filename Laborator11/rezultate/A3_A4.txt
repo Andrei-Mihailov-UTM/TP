@@ -1,0 +1,11 @@
+python -c "from arsenal.windows.inventar import procese_din_json, evenimente_din_json; p = procese_din_json('arsenal/windows/start/procese.json'); e = evenimente_din_json('arsenal/windows/start/evenimente.json'); print('procese:', len(p)); print('suspecte:', sum(x.e_suspect() for x in p)); print('evenimente:', len(e)); print('alarma:', sum(x.e_suspect() for x in e))"
+
+STDOUT:
+procese: 7
+suspecte: 2
+evenimente: 8
+alarma: 5
+
+STDERR:
+
+Cod de iesire: 0

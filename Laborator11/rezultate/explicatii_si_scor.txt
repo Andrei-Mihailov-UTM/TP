@@ -1,0 +1,13 @@
+python -c "from arsenal.windows.inventar import Inventar, evenimente_din_json; inv = Inventar.din_json('arsenal/windows/start/procese.json'); ev = evenimente_din_json('arsenal/windows/start/evenimente.json'); print('\n'.join(f'{e.id}: {e.explica()}' for e in ev if e.e_suspect())); print('scor:', inv.scor(ev))"
+
+STDOUT:
+4625: Autentificare esuata; posibil brute force la repetare.
+4625: Autentificare esuata; posibil brute force la repetare.
+4625: Autentificare esuata; posibil brute force la repetare.
+7045: A fost instalat un serviciu nou.
+1102: Jurnalul de audit a fost sters.
+scor: 7
+
+STDERR:
+
+Cod de iesire: 0

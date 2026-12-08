@@ -1,0 +1,10 @@
+python -c "from arsenal.windows.inventar import Proces; p = Proces(3120, 'update.exe', 'ana', r'C:\Users\ana\AppData\Local\Temp\update.exe'); print(p.pid, p.nume); print(p); print(p.e_suspect())"
+
+STDOUT:
+3120 update.exe
+Proces(pid=3120, nume='update.exe', user='ana', cale='C:\\Users\\ana\\AppData\\Local\\Temp\\update.exe')
+True
+
+STDERR:
+
+Cod de iesire: 0
