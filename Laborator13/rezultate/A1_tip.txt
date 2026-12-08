@@ -1,0 +1,9 @@
+Director: .
+python -c "from arsenal.forensics.amprente import tip; print(tip(b'\x89PNG\r\n'), tip(b'%PDF-1.4'), tip(b'text'))"
+
+STDOUT:
+PNG PDF necunoscut
+
+STDERR:
+
+Cod de iesire: 0

@@ -1,0 +1,11 @@
+Director: .
+python -m arsenal.forensics.amprente arsenal/forensics/probe
+
+STDOUT:
+arhiva.zip     ZIP         e026715077436f53
+imagine.png    PNG         ea3a9848da7e6c1d
+note.txt       necunoscut  27f8884260c60ec9
+
+STDERR:
+
+Cod de iesire: 0

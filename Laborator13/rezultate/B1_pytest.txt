@@ -1,0 +1,60 @@
+Director: reparare
+Comanda: python -m pytest -q -p no:cacheprovider
+
+.FF                                                                      [100%]
+================================== FAILURES ===================================
+______________________________ test_amprenta_png ______________________________
+
+    def test_amprenta_png():
+>       r = amprenta_fisier(os.path.join(PROBE, "imagine.png"))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_amprente.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+amprente.py:20: in amprenta_fisier
+    "tip": tip(date[:8]),
+           ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+head = '‰PNG\n\x1a\n\x00'
+
+    def tip(head):
+        for semnatura, nume in MAGIC.items():
+>           if head.startswith(semnatura):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: startswith first arg must be str or a tuple of str, not bytes
+
+amprente.py:11: TypeError
+_____________________________ test_scaneaza_toate _____________________________
+
+    def test_scaneaza_toate():
+>       rez = scaneaza(PROBE)
+              ^^^^^^^^^^^^^^^
+
+test_amprente.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+amprente.py:29: in scaneaza
+    rez.append(amprenta_fisier(cale))
+               ^^^^^^^^^^^^^^^^^^^^^
+amprente.py:20: in amprenta_fisier
+    "tip": tip(date[:8]),
+           ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+head = 'PK\x03\x04cont'
+
+    def tip(head):
+        for semnatura, nume in MAGIC.items():
+>           if head.startswith(semnatura):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: startswith first arg must be str or a tuple of str, not bytes
+
+amprente.py:11: TypeError
+=========================== short test summary info ===========================
+FAILED test_amprente.py::test_amprenta_png - TypeError: startswith first arg ...
+FAILED test_amprente.py::test_scaneaza_toate - TypeError: startswith first ar...
+2 failed, 1 passed in 0.27s
+
+STDERR:
+
+Cod de iesire: 1

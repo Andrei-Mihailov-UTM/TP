@@ -1,0 +1,22 @@
+Director: reparare
+python -m pytest -q -p no:cacheprovider
+
+STDOUT:
+..F                                                                      [100%]
+================================== FAILURES ===================================
+_____________________________ test_scaneaza_toate _____________________________
+
+    def test_scaneaza_toate():
+        rez = scaneaza(PROBE)
+>       assert len(rez) == 4
+E       AssertionError: assert 3 == 4
+E        +  where 3 = len([{'nume': 'arhiva.zip', 'tip': 'ZIP', 'sha256': 'e026715077436f53'}, {'nume': 'imagine.png', 'tip': 'PNG', 'sha256': 'ea3a9848da7e6c1d'}, {'nume': 'note.txt', 'tip': 'necunoscut', 'sha256': '27f8884260c60ec9'}])
+
+test_amprente.py:23: AssertionError
+=========================== short test summary info ===========================
+FAILED test_amprente.py::test_scaneaza_toate - AssertionError: assert 3 == 4
+1 failed, 2 passed in 0.22s
+
+STDERR:
+
+Cod de iesire: 1

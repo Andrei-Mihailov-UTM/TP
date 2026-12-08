@@ -1,0 +1,40 @@
+{
+  "raport_pdf_lipseste": true,
+  "verificari": [
+    {
+      "fisier": "arsenal/forensics/probe/arhiva.zip",
+      "identic_cu_arhiva": true,
+      "sha256": "e026715077436f5374bf8e0adfa2cb3550e2d41fe3ba394ab71c56ea1a29dd17"
+    },
+    {
+      "fisier": "arsenal/forensics/probe/imagine.png",
+      "identic_cu_arhiva": true,
+      "sha256": "ea3a9848da7e6c1de0bedd8103f25b6a4d4cdd81944244463c23bdbb745ef713"
+    },
+    {
+      "fisier": "arsenal/forensics/probe/note.txt",
+      "identic_cu_arhiva": true,
+      "sha256": "27f8884260c60ec908d4bd1cf31a839d71437a603377d52553f8b0c68914ed82"
+    },
+    {
+      "fisier": "reparare/test_amprente.py",
+      "identic_cu_arhiva": true,
+      "sha256": "c3ee08392ca689b6a8e5a82bff1eb7d2aa9d5d8468bff1be368453fae96d26a0"
+    },
+    {
+      "fisier": "reparare/probe/arhiva.zip",
+      "identic_cu_arhiva": true,
+      "sha256": "e026715077436f5374bf8e0adfa2cb3550e2d41fe3ba394ab71c56ea1a29dd17"
+    },
+    {
+      "fisier": "reparare/probe/imagine.png",
+      "identic_cu_arhiva": true,
+      "sha256": "ea3a9848da7e6c1de0bedd8103f25b6a4d4cdd81944244463c23bdbb745ef713"
+    },
+    {
+      "fisier": "reparare/probe/note.txt",
+      "identic_cu_arhiva": true,
+      "sha256": "27f8884260c60ec908d4bd1cf31a839d71437a603377d52553f8b0c68914ed82"
+    }
+  ]
+}

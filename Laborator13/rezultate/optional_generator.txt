@@ -1,0 +1,10 @@
+Director: .
+python -c "from arsenal.forensics.amprente import amprente_lenes, scaneaza; p = 'arsenal/forensics/probe'; print('rezultate egale:', list(amprente_lenes(p)) == scaneaza(p)); print(list(amprente_lenes(p)))"
+
+STDOUT:
+rezultate egale: True
+[{'nume': 'arhiva.zip', 'tip': 'ZIP', 'sha256': 'e026715077436f53'}, {'nume': 'imagine.png', 'tip': 'PNG', 'sha256': 'ea3a9848da7e6c1d'}, {'nume': 'note.txt', 'tip': 'necunoscut', 'sha256': '27f8884260c60ec9'}]
+
+STDERR:
+
+Cod de iesire: 0

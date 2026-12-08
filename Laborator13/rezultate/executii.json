@@ -1,0 +1,55 @@
+{
+  "python": "3.12.16",
+  "toate_verificarile_trec": false,
+  "executii": [
+    {
+      "nume": "A1_tip",
+      "comanda": "python -c \"from arsenal.forensics.amprente import tip; print(tip(b'\\x89PNG\\r\\n'), tip(b'%PDF-1.4'), tip(b'text'))\"",
+      "cod": 0,
+      "cod_asteptat": 0,
+      "verificare_reusita": true
+    },
+    {
+      "nume": "A2_A3_scanare",
+      "comanda": "python -m arsenal.forensics.amprente arsenal/forensics/probe",
+      "cod": 0,
+      "cod_asteptat": 0,
+      "verificare_reusita": true
+    },
+    {
+      "nume": "A4_pytest",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/forensics/test_amprente.py",
+      "cod": 1,
+      "cod_asteptat": 0,
+      "verificare_reusita": false
+    },
+    {
+      "nume": "teste_suplimentare",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/forensics/test_suplimentar.py",
+      "cod": 0,
+      "cod_asteptat": 0,
+      "verificare_reusita": true
+    },
+    {
+      "nume": "B_final",
+      "comanda": "python -m pytest -q -p no:cacheprovider",
+      "cod": 1,
+      "cod_asteptat": 0,
+      "verificare_reusita": false
+    },
+    {
+      "nume": "optional_generator",
+      "comanda": "python -c \"from arsenal.forensics.amprente import amprente_lenes, scaneaza; p = 'arsenal/forensics/probe'; print('rezultate egale:', list(amprente_lenes(p)) == scaneaza(p)); print(list(amprente_lenes(p)))\"",
+      "cod": 0,
+      "cod_asteptat": 0,
+      "verificare_reusita": true
+    },
+    {
+      "nume": "folder_lipsa",
+      "comanda": "python -m arsenal.forensics.amprente inexistent",
+      "cod": 2,
+      "cod_asteptat": 2,
+      "verificare_reusita": true
+    }
+  ]
+}

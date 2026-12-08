@@ -1,0 +1,9 @@
+Director: .
+python -m arsenal.forensics.amprente inexistent
+
+STDOUT:
+
+STDERR:
+Eroare la citirea probelor: [WinError 3] Системе не удается найти указанный путь: 'inexistent'
+
+Cod de iesire: 2

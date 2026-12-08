@@ -1,0 +1,22 @@
+[
+  {
+    "etapa": 0,
+    "cod": 1,
+    "rezumat": "3 failed in 0.23s"
+  },
+  {
+    "etapa": 1,
+    "cod": 1,
+    "rezumat": "2 failed, 1 passed in 0.27s"
+  },
+  {
+    "etapa": 2,
+    "cod": 1,
+    "rezumat": "2 failed, 1 passed in 0.23s"
+  },
+  {
+    "etapa": 3,
+    "cod": 1,
+    "rezumat": "1 failed, 2 passed in 0.27s"
+  }
+]
