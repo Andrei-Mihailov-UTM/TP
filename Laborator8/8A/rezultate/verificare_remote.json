@@ -1,6 +1,0 @@
-{
-  "exercitiu-git": "c894f7e86b8f5b1b59f85af06384441ab960561c",
-  "exercitiu-2": "8940147b1c1dd24e1269528b1474c7ff60159f0d",
-  "data": "2026-11-30",
-  "metoda": "git ls-remote origin refs/heads/main"
-}
