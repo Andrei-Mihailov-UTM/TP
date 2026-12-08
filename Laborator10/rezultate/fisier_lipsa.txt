@@ -1,0 +1,9 @@
+python -m arsenal.aparare.parse_auth inexistent.log
+
+STDOUT:
+Esecuri de autentificare: 0
+
+STDERR:
+nu gasesc inexistent.log
+
+Cod de iesire: 0

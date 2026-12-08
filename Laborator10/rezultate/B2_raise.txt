@@ -1,0 +1,12 @@
+python -c "from arsenal.aparare.detector import suspecti; suspecti({}, 0)"
+
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\outputs\Laborator10\arsenal\aparare\detector.py", line 10, in suspecti
+    raise ValueError(f"prag invalid: {prag} (cel putin 1)")
+ValueError: prag invalid: 0 (cel putin 1)
+
+Cod de iesire: 1

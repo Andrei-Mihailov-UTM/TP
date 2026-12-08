@@ -1,0 +1,11 @@
+python -c "from arsenal.aparare.parse_auth import esec, citeste_esecuri, pe_ip; print(esec('Failed password for root from 203.0.113.9 port 51230 ssh2')); print(esec('<linie stricata fara structura>')); e = citeste_esecuri('arsenal/aparare/start/auth.log'); print('esecuri:', len(e)); print(pe_ip(e).most_common())"
+
+STDOUT:
+('root', '203.0.113.9')
+None
+esecuri: 15
+[('203.0.113.9', 13), ('198.51.100.7', 2)]
+
+STDERR:
+
+Cod de iesire: 0

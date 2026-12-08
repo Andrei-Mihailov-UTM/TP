@@ -1,0 +1,11 @@
+python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --top 1
+
+STDOUT:
+Esecuri de autentificare: 15
+  203.0.113.9: 13
+Suspecti (prag 10):
+  203.0.113.9  (13 incercari)  BRUTE FORCE
+
+STDERR:
+
+Cod de iesire: 0

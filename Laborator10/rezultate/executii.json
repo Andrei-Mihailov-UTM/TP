@@ -1,0 +1,77 @@
+{
+  "python": "3.12.16",
+  "executii": [
+    {
+      "nume": "A1_A3",
+      "comanda": "python -c \"from arsenal.aparare.parse_auth import esec, citeste_esecuri, pe_ip; print(esec('Failed password for root from 203.0.113.9 port 51230 ssh2')); print(esec('<linie stricata fara structura>')); e = citeste_esecuri('arsenal/aparare/start/auth.log'); print('esecuri:', len(e)); print(pe_ip(e).most_common())\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "A4_rezumat",
+      "comanda": "python -m arsenal.aparare.parse_auth arsenal/aparare/start/auth.log",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B1_praguri",
+      "comanda": "python -c \"from arsenal.aparare.detector import suspecti; c = {'203.0.113.9': 13, '198.51.100.7': 2}; print(suspecti(c)); print(suspecti(c, prag=2))\"",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B2_raise",
+      "comanda": "python -c \"from arsenal.aparare.detector import suspecti; suspecti({}, 0)\"",
+      "cod": 1,
+      "cod_asteptat": 1
+    },
+    {
+      "nume": "B3_rezumat",
+      "comanda": "python -m arsenal.aparare.detector arsenal/aparare/start/auth.log",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B3_prag2",
+      "comanda": "python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --prag 2",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B3_json",
+      "comanda": "python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --json",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "B4_pytest",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/aparare/test_detector.py",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "toate_testele",
+      "comanda": "python -m pytest -q -p no:cacheprovider arsenal/aparare",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "fisier_lipsa",
+      "comanda": "python -m arsenal.aparare.parse_auth inexistent.log",
+      "cod": 0,
+      "cod_asteptat": 0
+    },
+    {
+      "nume": "prag_invalid_cli",
+      "comanda": "python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --prag 0",
+      "cod": 2,
+      "cod_asteptat": 2
+    },
+    {
+      "nume": "optional_top",
+      "comanda": "python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --top 1",
+      "cod": 0,
+      "cod_asteptat": 0
+    }
+  ]
+}

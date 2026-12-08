@@ -1,0 +1,81 @@
+python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --json
+
+STDOUT:
+{
+  "esecuri": [
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "admin",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "test",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "oracle",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "git",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "ana",
+      "ip": "198.51.100.7"
+    },
+    {
+      "user": "ana",
+      "ip": "198.51.100.7"
+    },
+    {
+      "user": "admin",
+      "ip": "203.0.113.9"
+    },
+    {
+      "user": "root",
+      "ip": "203.0.113.9"
+    }
+  ],
+  "pe_ip": {
+    "203.0.113.9": 13,
+    "198.51.100.7": 2
+  },
+  "suspecti": [
+    [
+      "203.0.113.9",
+      13
+    ]
+  ]
+}
+
+STDERR:
+
+Cod de iesire: 0

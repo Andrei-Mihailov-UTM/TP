@@ -1,0 +1,9 @@
+python -m arsenal.aparare.detector arsenal/aparare/start/auth.log --prag 0
+
+STDOUT:
+
+STDERR:
+usage: detector.py [-h] [--prag PRAG] [--json] [--top TOP] log
+detector.py: error: prag invalid: 0 (cel putin 1)
+
+Cod de iesire: 2
