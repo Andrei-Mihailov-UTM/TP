@@ -1,0 +1,19 @@
+04 | Versiunea 3af2eef | verificare 08.12.2026
+TypeError la len(tinte): text lipit cu un numar la linia 52; am schimbat len(tinte) in str(len(tinte))
+
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+sar peste 192.168.56.103 : port invalid abc
+Traceback (most recent call last):
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\04_3af2eef\inventar.py", line 67, in <module>
+    main()
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\04_3af2eef\inventar.py", line 54, in main
+    grupe = pe_servicii(tinte)
+            ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\04_3af2eef\inventar.py", line 26, in pe_servicii
+    serviciu = t["serviciu"]
+               ~^^^^^^^^^^^^
+KeyError: 'serviciu'
+
+Cod de terminare: 1

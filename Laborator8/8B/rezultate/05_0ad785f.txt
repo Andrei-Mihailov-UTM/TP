@@ -1,0 +1,19 @@
+05 | Versiunea 0ad785f | verificare 08.12.2026
+KeyError serviciu: am inlocuit accesul direct cu get
+
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+ssh: [22]
+Traceback (most recent call last):
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\05_0ad785f\inventar.py", line 68, in <module>
+    main()
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\05_0ad785f\inventar.py", line 59, in main
+    mari = peste_prag(tinte, a.prag)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\05_0ad785f\inventar.py", line 41, in peste_prag
+    if port > prag:
+       ^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'int' and 'str'
+
+Cod de terminare: 1

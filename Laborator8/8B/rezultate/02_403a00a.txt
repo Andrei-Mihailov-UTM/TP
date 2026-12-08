@@ -1,0 +1,14 @@
+02 | Versiunea 403a00a | verificare 08.12.2026
+IndentationError la return: lipsea randul identat dupa ':' de la linia 18
+
+python inventar.py tinte.json --prag 1000
+
+Traceback (most recent call last):
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\02_403a00a\inventar.py", line 67, in <module>
+    main()
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\02_403a00a\inventar.py", line 52, in main
+    print("Tinte citite: " + len(tinta))
+                                 ^^^^^
+NameError: name 'tinta' is not defined. Did you mean: 'tinte'?
+
+Cod de terminare: 1

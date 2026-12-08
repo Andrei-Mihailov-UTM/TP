@@ -1,0 +1,4 @@
+d77a423 Ignor mediul virtual
+1169f2b Add introductory text to README
+92e04aa Adaug salut.py
+ed1770e Initial commit

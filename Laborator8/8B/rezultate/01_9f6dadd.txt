@@ -1,0 +1,11 @@
+01 | Versiunea 9f6dadd | verificare 08.12.2026
+SyntaxError ':': lipseste ':' la linia 8
+
+python inventar.py tinte.json --prag 1000
+
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\01_9f6dadd\inventar.py", line 19
+    return None
+    ^^^^^^
+IndentationError: expected an indented block after 'except' statement on line 18
+
+Cod de terminare: 1

@@ -1,0 +1,23 @@
+09 | Versiunea da75ca2 | verificare 08.12.2026
+peste_prag: return dupa parcurgerea intregii liste
+
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+sar peste 192.168.56.103 : port invalid abc
+ssh: [22]
+http: [8080]
+mysql: [3306]
+necunoscut: [5432]
+Traceback (most recent call last):
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\09_da75ca2\inventar.py", line 68, in <module>
+    main()
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\09_da75ca2\inventar.py", line 59, in main
+    mari = peste_prag(tinte, a.prag)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\Documents\Codex\2026-12-08\realizarea-integral-a-lucr-rii-practice\work\lab8\versions\09_da75ca2\inventar.py", line 40, in peste_prag
+    port = int(t["port"])
+           ^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'abc'
+
+Cod de terminare: 1

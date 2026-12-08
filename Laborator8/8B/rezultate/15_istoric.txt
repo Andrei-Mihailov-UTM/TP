@@ -1,0 +1,16 @@
+Istoric existent | git log --oneline
+Verificat la 08.12.2026; fara commit-uri noi.
+
+c894f7e Raportul uneltei reparate
+f99852d pe_servicii: pastrez porturile deja adaugate
+ee3c21c ValueError la port: folosesc port_valid si sar peste None
+da75ca2 peste_prag: return dupa parcurgerea intregii liste
+75f395b serviciu lipsa: valoare implicita necunoscut
+c790329 pe_servicii: return dupa prelucrarea tuturor tintelor
+05c2c78 TypeError la prag: conversie int in argparse
+0ad785f KeyError serviciu: am inlocuit accesul direct cu get
+3af2eef TypeError la len(tinte): text lipit cu un numar la linia 52; am schimbat len(tinte) in str(len(tinte))
+bd87be3 NameError tinta: numele corect e tinte la linia 52
+403a00a IndentationError la return: lipsea randul identat dupa ':' de la linia 18
+9f6dadd SyntaxError ':': lipseste ':' la linia 8
+b9f8e04 Pornire: inventar.py stricat

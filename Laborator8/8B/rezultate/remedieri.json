@@ -1,0 +1,91 @@
+[
+  {
+    "commit": "b9f8e04164746101c9755b29634f09ee4f2e1ae8",
+    "subject": "Pornire: inventar.py stricat",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nnew file mode 100644\nindex 0000000..184017b\n--- /dev/null\n+++ b/depanare/inventar.py\n@@ -0,0 +1,67 @@\n+# inventar.py - rezumatul tintelor dintr-un fisier JSON\n+# Unealta a fost scrisa in graba si nu mai merge. Reparati-o.\n+# Rulare:  python inventar.py tinte.json --prag 1000\n+import argparse\n+import json\n+\n+\n+def incarca(cale)\n+    \"\"\"Citeste lista de tinte din fisierul JSON.\"\"\"\n+    with open(cale) as f:\n+        return json.load(f)\n+\n+\n+def port_valid(text):\n+    \"\"\"Intoarce portul ca int, sau None daca nu e un numar.\"\"\"\n+    try:\n+        return int(text)\n+    except ValueError:\n+    return None\n+\n+\n+def pe_servicii(tinte):\n+    \"\"\"Dict: serviciu -> lista de porturi.\"\"\"\n+    grupe = {}\n+    for t in tinte:\n+        serviciu = t[\"serviciu\"]\n+        port = port_valid(t[\"port\"])\n+        if port is None:\n+            print(\"sar peste\", t[\"gazda\"], \": port invalid\", t[\"port\"])\n+            continue\n+        grupe[serviciu] = []\n+        grupe[serviciu].append(port)\n+\n+\n+def peste_prag(tinte, prag):\n+    \"\"\"Lista gazdelor cu un port mai mare decat pragul.\"\"\"\n+    rezultat = []\n+    for t in tinte:\n+        port = int(t[\"port\"])\n+        if port > prag:\n+            rezultat.append(t[\"gazda\"])\n+        return rezultat\n+\n+\n+def main():\n+    p = argparse.ArgumentParser()\n+    p.add_argument(\"fisier\")\n+    p.add_argument(\"--prag\", default=1024)\n+    a = p.parse_args()\n+\n+    tinte = incarca(a.fisier)\n+    print(\"Tinte citite: \" + len(tinta))\n+\n+    grupe = pe_servicii(tinte)\n+    for serviciu, porturi in grupe.items():\n+        print(f\"{serviciu}: {porturi}\")\n+\n+    mari = peste_prag(tinte, a.prag)\n+    print(f\"Peste {a.prag}: {mari}\")\n+\n+    with open(\"raport_inventar.json\", \"w\") as f:\n+        json.dump({\"servicii\": grupe, \"peste_prag\": mari}, f, indent=2)\n+    print(\"Raport salvat in raport_inventar.json\")\n+\n+\n+if __name__ == \"__main__\":\n+    main()\n",
+    "exit_code": 1,
+    "output": "  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\00_b9f8e04\\inventar.py\", line 8\n    def incarca(cale)\n                     ^\nSyntaxError: expected ':'\n"
+  },
+  {
+    "commit": "9f6dadd61793259f8508df9b668ad5db4556f0e7",
+    "subject": "SyntaxError ':': lipseste ':' la linia 8",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 184017b..e8a728d 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -6,5 +6,5 @@ import json\n \n \n-def incarca(cale)\n+def incarca(cale):\n     \"\"\"Citeste lista de tinte din fisierul JSON.\"\"\"\n     with open(cale) as f:\n",
+    "exit_code": 1,
+    "output": "  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\01_9f6dadd\\inventar.py\", line 19\n    return None\n    ^^^^^^\nIndentationError: expected an indented block after 'except' statement on line 18\n"
+  },
+  {
+    "commit": "403a00ace6cc9f15fb04535d2178c0b6e80b0d5b",
+    "subject": "IndentationError la return: lipsea randul identat dupa ':' de la linia 18",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex e8a728d..2db8004 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -17,5 +17,5 @@ def port_valid(text):\n         return int(text)\n     except ValueError:\n-    return None\n+        return None\n \n \n",
+    "exit_code": 1,
+    "output": "Traceback (most recent call last):\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\02_403a00a\\inventar.py\", line 67, in <module>\n    main()\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\02_403a00a\\inventar.py\", line 52, in main\n    print(\"Tinte citite: \" + len(tinta))\n                                 ^^^^^\nNameError: name 'tinta' is not defined. Did you mean: 'tinte'?\n"
+  },
+  {
+    "commit": "bd87be32dad6df04dcd5c1910352fcfb9bf60263",
+    "subject": "NameError tinta: numele corect e tinte la linia 52",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 2db8004..3419e64 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -50,5 +50,5 @@ def main():\n \n     tinte = incarca(a.fisier)\n-    print(\"Tinte citite: \" + len(tinta))\n+    print(\"Tinte citite: \" + len(tinte))\n \n     grupe = pe_servicii(tinte)\n",
+    "exit_code": 1,
+    "output": "Traceback (most recent call last):\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\03_bd87be3\\inventar.py\", line 67, in <module>\n    main()\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\03_bd87be3\\inventar.py\", line 52, in main\n    print(\"Tinte citite: \" + len(tinte))\n          ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~\nTypeError: can only concatenate str (not \"int\") to str\n"
+  },
+  {
+    "commit": "3af2eeff1f9fc40dbef33e226295ac70f7574b7c",
+    "subject": "TypeError la len(tinte): text lipit cu un numar la linia 52; am schimbat len(tinte) in str(len(tinte))",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 3419e64..211afdb 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -50,5 +50,5 @@ def main():\n \n     tinte = incarca(a.fisier)\n-    print(\"Tinte citite: \" + len(tinte))\n+    print(\"Tinte citite: \" + str(len(tinte)))\n \n     grupe = pe_servicii(tinte)\n",
+    "exit_code": 1,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nTraceback (most recent call last):\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\04_3af2eef\\inventar.py\", line 67, in <module>\n    main()\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\04_3af2eef\\inventar.py\", line 54, in main\n    grupe = pe_servicii(tinte)\n            ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\04_3af2eef\\inventar.py\", line 26, in pe_servicii\n    serviciu = t[\"serviciu\"]\n               ~^^^^^^^^^^^^\nKeyError: 'serviciu'\n"
+  },
+  {
+    "commit": "0ad785f55c3b75af23f4f90f6602708f146344f3",
+    "subject": "KeyError serviciu: am inlocuit accesul direct cu get",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 211afdb..76431a5 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -24,5 +24,5 @@ def pe_servicii(tinte):\n     grupe = {}\n     for t in tinte:\n-        serviciu = t[\"serviciu\"]\n+        serviciu = t.get(\"serviciu\")\n         port = port_valid(t[\"port\"])\n         if port is None:\n@@ -31,4 +31,5 @@ def pe_servicii(tinte):\n         grupe[serviciu] = []\n         grupe[serviciu].append(port)\n+        return grupe\n \n \n",
+    "exit_code": 1,
+    "output": "Tinte citite: 6\nssh: [22]\nTraceback (most recent call last):\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\05_0ad785f\\inventar.py\", line 68, in <module>\n    main()\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\05_0ad785f\\inventar.py\", line 59, in main\n    mari = peste_prag(tinte, a.prag)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\05_0ad785f\\inventar.py\", line 41, in peste_prag\n    if port > prag:\n       ^^^^^^^^^^^\nTypeError: '>' not supported between instances of 'int' and 'str'\n"
+  },
+  {
+    "commit": "05c2c78ca89a8a2c4d2b70fb54a0318ee388a96a",
+    "subject": "TypeError la prag: conversie int in argparse",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 76431a5..f701204 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -47,5 +47,5 @@ def main():\n     p = argparse.ArgumentParser()\n     p.add_argument(\"fisier\")\n-    p.add_argument(\"--prag\", default=1024)\n+    p.add_argument(\"--prag\", type=int, default=1024)\n     a = p.parse_args()\n \n",
+    "exit_code": 0,
+    "output": "Tinte citite: 6\nssh: [22]\nPeste 1000: []\nRaport salvat in raport_inventar.json\n"
+  },
+  {
+    "commit": "c7903290e337ebef536ce1717648541c284d0f1a",
+    "subject": "pe_servicii: return dupa prelucrarea tuturor tintelor",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex f701204..3d40176 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -31,5 +31,5 @@ def pe_servicii(tinte):\n         grupe[serviciu] = []\n         grupe[serviciu].append(port)\n-        return grupe\n+    return grupe\n \n \n",
+    "exit_code": 0,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nssh: [22]\nhttp: [8080]\nmysql: [3306]\nNone: [5432]\nPeste 1000: []\nRaport salvat in raport_inventar.json\n"
+  },
+  {
+    "commit": "75f395b6d9dae02fff76fba43a643716724d314e",
+    "subject": "serviciu lipsa: valoare implicita necunoscut",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 3d40176..e274ea9 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -24,5 +24,5 @@ def pe_servicii(tinte):\n     grupe = {}\n     for t in tinte:\n-        serviciu = t.get(\"serviciu\")\n+        serviciu = t.get(\"serviciu\", \"necunoscut\")\n         port = port_valid(t[\"port\"])\n         if port is None:\n",
+    "exit_code": 0,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nssh: [22]\nhttp: [8080]\nmysql: [3306]\nnecunoscut: [5432]\nPeste 1000: []\nRaport salvat in raport_inventar.json\n"
+  },
+  {
+    "commit": "da75ca20dab67c55ed4e23b36a203f7a59a2a2d3",
+    "subject": "peste_prag: return dupa parcurgerea intregii liste",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex e274ea9..51ec1e7 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -41,5 +41,5 @@ def peste_prag(tinte, prag):\n         if port > prag:\n             rezultat.append(t[\"gazda\"])\n-        return rezultat\n+    return rezultat\n \n \n",
+    "exit_code": 1,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nssh: [22]\nhttp: [8080]\nmysql: [3306]\nnecunoscut: [5432]\nTraceback (most recent call last):\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\09_da75ca2\\inventar.py\", line 68, in <module>\n    main()\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\09_da75ca2\\inventar.py\", line 59, in main\n    mari = peste_prag(tinte, a.prag)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Andrei\\Documents\\Codex\\2026-12-08\\realizarea-integral-a-lucr-rii-practice\\work\\lab8\\versions\\09_da75ca2\\inventar.py\", line 40, in peste_prag\n    port = int(t[\"port\"])\n           ^^^^^^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'abc'\n"
+  },
+  {
+    "commit": "ee3c21c94d3c5b6adb988c251d40ccedb988129f",
+    "subject": "ValueError la port: folosesc port_valid si sar peste None",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 51ec1e7..8e7e7c3 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -38,5 +38,7 @@ def peste_prag(tinte, prag):\n     rezultat = []\n     for t in tinte:\n-        port = int(t[\"port\"])\n+        port = port_valid(t[\"port\"])\n+        if port is None:\n+            continue\n         if port > prag:\n             rezultat.append(t[\"gazda\"])\n",
+    "exit_code": 0,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nssh: [22]\nhttp: [8080]\nmysql: [3306]\nnecunoscut: [5432]\nPeste 1000: ['192.168.56.102', '192.168.56.103', '192.168.56.104']\nRaport salvat in raport_inventar.json\n"
+  },
+  {
+    "commit": "f99852d12f7fc599441b223b28dfc8c4b39f5c7f",
+    "subject": "pe_servicii: pastrez porturile deja adaugate",
+    "diff": "diff --git a/depanare/inventar.py b/depanare/inventar.py\nindex 8e7e7c3..1f32fc4 100644\n--- a/depanare/inventar.py\n+++ b/depanare/inventar.py\n@@ -29,5 +29,6 @@ def pe_servicii(tinte):\n             print(\"sar peste\", t[\"gazda\"], \": port invalid\", t[\"port\"])\n             continue\n-        grupe[serviciu] = []\n+        if serviciu not in grupe:\n+            grupe[serviciu] = []\n         grupe[serviciu].append(port)\n     return grupe\n",
+    "exit_code": 0,
+    "output": "Tinte citite: 6\nsar peste 192.168.56.103 : port invalid abc\nssh: [22]\nhttp: [80, 8080]\nmysql: [3306]\nnecunoscut: [5432]\nPeste 1000: ['192.168.56.102', '192.168.56.103', '192.168.56.104']\nRaport salvat in raport_inventar.json\n"
+  },
+  {
+    "commit": "c894f7e86b8f5b1b59f85af06384441ab960561c",
+    "subject": "Raportul uneltei reparate",
+    "diff": ""
+  }
+]

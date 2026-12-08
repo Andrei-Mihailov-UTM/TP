@@ -1,0 +1,15 @@
+08 | Versiunea 75f395b | verificare 08.12.2026
+serviciu lipsa: valoare implicita necunoscut
+
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+sar peste 192.168.56.103 : port invalid abc
+ssh: [22]
+http: [8080]
+mysql: [3306]
+necunoscut: [5432]
+Peste 1000: []
+Raport salvat in raport_inventar.json
+
+Cod de terminare: 0

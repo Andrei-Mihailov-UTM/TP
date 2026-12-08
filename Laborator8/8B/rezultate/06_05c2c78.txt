@@ -1,0 +1,11 @@
+06 | Versiunea 05c2c78 | verificare 08.12.2026
+TypeError la prag: conversie int in argparse
+
+python inventar.py tinte.json --prag 1000
+
+Tinte citite: 6
+ssh: [22]
+Peste 1000: []
+Raport salvat in raport_inventar.json
+
+Cod de terminare: 0
